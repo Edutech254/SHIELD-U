@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post an Incident</title>
+    <link rel="stylesheet" href="posts.css">
+</head>
+<body>
+    <h1><br>POST AN INCIDENT</h1>
+
+    <!-- Form for uploading a photo -->
+    <form action="upload.php" method="post" enctype="multipart/form-data">
+        <label for="file"><br>Upload a Photo:</label>
+        <input type="file" name="file" id="file" required>
+        <button type="submit" name="submit_photo">UPLOAD PHOTO</button>
+    </form>
+    <br><br>
+
+    <!-- Form for writing text -->
+    <form action="upload.php" method="post">
+        <label for="text">Post About Your Incident:</label>
+        <textarea name="text" id="text" rows="5" cols="40" placeholder="Describe the incident here it will be private" required></textarea>
+        <button type="submit" name="submit_text">POST</button>
+    </form>
+
+    <!-- Button to go back to home.php -->
+    <div style="text-align: center; margin: 20px 0;">
+        <a href="home.php">
+            <button class="btn-home">Back to Home</button>
+        </a>
+    </div>
+</body>
+</html>
