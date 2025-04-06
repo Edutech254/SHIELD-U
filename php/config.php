@@ -1,4 +1,7 @@
-<?php 
+<?php
+$conn = new mysqli("localhost", "root", "", "shield_u");
 
-$con = mysqli_connect("localhost","root","","code") or die("could't connect to the database");
+if ($conn->connect_error) {
+    die("Connection failed: " . $conn->connect_error);
+}
 ?>

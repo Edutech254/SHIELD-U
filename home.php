@@ -53,7 +53,7 @@ if (!$result) {
 
         <div class="right-links">
             <?php 
-            echo "<a href='edit.php?Id=$res_id'>Change Profile</a>";
+            echo "<a href= edit.php?Id=$res_id'>Change Profile</a>";
             ?>
             <a href="php/logout.php"><button class="btn">Log out</button></a>
         </div>
@@ -63,7 +63,7 @@ if (!$result) {
         <div class="main-box top">
             <div class="top">
                 <div class="box">
-                    <p><b> Welcome <br><?php echo $res_Uname ?></b>, </p>
+                    <p><b> Welcome <br><?php echo $res_Uname ?></b> </p>
                 </div>
                 <div class="box">
                     <p><b>Your email is <br><?php echo $res_email ?>.</b></p>
